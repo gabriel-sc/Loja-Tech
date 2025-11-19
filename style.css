@@ -1,0 +1,6 @@
+body { font-family: Arial; background: #f0f0f0; margin: 0; }
+header { background: #222; color: white; padding: 20px; display: flex; justify-content: space-between; }
+nav a { color: white; margin-left: 20px; text-decoration: none; }
+.produtos { display: flex; flex-wrap: wrap; padding: 20px; }
+.produto { background: white; padding: 20px; margin: 10px; width: 200px; border-radius: 10px; }
+button { padding: 10px; cursor: pointer; }
